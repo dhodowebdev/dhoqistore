@@ -4,299 +4,583 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Dhoqi Store - Toko komputer, laptop, aksesori, dan produk teknologi.">
-  <title>Dhoqi Store | Technology & Computer Store</title>
-  <link rel="stylesheet" href="style.css">
+
+  <title>Dhoqi Store | Computer & Technology Store</title>
+  <meta name="description" content="Dhoqi Store menyediakan komputer, laptop, aksesori, perangkat jaringan, dan berbagai kebutuhan teknologi.">
+  <meta name="theme-color" content="#171717">
+
+  <link rel="icon" href="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header class="header">
+<!-- PAGE LOADER -->
+<div class="page-loader" id="pageLoader">
+  <div class="loader-logo">
+    <img src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg" alt="Dhoqi Store">
+  </div>
+  <div class="loader-line"></div>
+  <p>DHOQI STORE</p>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
   <div class="container nav">
-    <a href="#" class="brand">
-      <span class="brand-icon">D</span>
-      <span>DHOQI<span class="red"> STORE</span></span>
+
+    <a href="#home" class="brand">
+      <span class="brand-logo-wrap">
+        <img
+          class="brand-logo"
+          src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+          alt="Logo asli Dhoqi Store">
+      </span>
+      <span class="brand-name">DHOQI <b>STORE</b></span>
     </a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
 
-    <nav id="navMenu">
-      <a href="#home">Beranda</a>
-      <a href="#kategori">Kategori</a>
-      <a href="#produk">Produk</a>
-      <a href="#tentang">Tentang Kami</a>
-      <a href="#kontak" class="nav-button">Hubungi Kami</a>
+    <nav class="nav-menu" id="navMenu">
+      <a href="#home" class="nav-link active">Beranda</a>
+      <a href="#kategori" class="nav-link">Kategori</a>
+      <a href="#produk" class="nav-link">Produk</a>
+      <a href="#tentang" class="nav-link">Tentang Kami</a>
+      <a href="#kontak" class="nav-contact">Hubungi Kami <span>↗</span></a>
     </nav>
+
   </div>
 </header>
 
 <main>
+
+<!-- HERO -->
 <section class="hero" id="home">
-  <div class="hero-bg"></div>
-  <div class="container hero-content">
-    <div class="hero-text reveal">
-      <span class="eyebrow">YOUR TECHNOLOGY PARTNER</span>
-      <h1>Technology for<br><span>Better Future.</span></h1>
-      <p>
-        Temukan komputer, laptop, aksesori, dan berbagai kebutuhan
-        teknologi untuk mendukung aktivitas kerja, pendidikan, dan bisnis.
-      </p>
-      <div class="hero-actions">
-        <a href="#produk" class="btn btn-red">Jelajahi Produk</a>
-        <a href="#tentang" class="btn btn-outline">Tentang Kami</a>
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow hero-glow-one"></div>
+  <div class="hero-glow hero-glow-two"></div>
+
+  <div class="container hero-container">
+
+    <div class="hero-content reveal">
+      <div class="hero-label">
+        <span class="label-dot"></span>
+        COMPUTER & TECHNOLOGY STORE
       </div>
-      <div class="hero-note">
-        <span class="dot"></span> Computer · Laptop · Technology
+
+      <h1>
+        Upgrade Your
+        <span>Digital Life.</span>
+      </h1>
+
+      <p class="hero-description">
+        Temukan berbagai kebutuhan komputer, laptop, aksesori,
+        dan perangkat teknologi untuk mendukung produktivitas,
+        pendidikan, pekerjaan, serta bisnis Anda.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#produk" class="btn btn-primary">
+          Jelajahi Produk <span>↗</span>
+        </a>
+        <a href="#tentang" class="btn btn-outline">
+          Tentang Dhoqi Store
+        </a>
+      </div>
+
+      <div class="hero-bottom-note">
+        <div class="note-line"></div>
+        <span>Technology · Quality · Productivity</span>
       </div>
     </div>
 
     <div class="hero-visual reveal">
-      <div class="visual-circle"></div>
-      <div class="visual-card">
-        <div class="visual-label">DHOQI STORE</div>
-        <div class="laptop">
-          <div class="laptop-screen">
-            <div class="screen-logo">D</div>
-            <span>TECHNOLOGY</span>
+      <div class="visual-orbit orbit-a"></div>
+      <div class="visual-orbit orbit-b"></div>
+
+      <div class="hero-main-card">
+        <div class="hero-card-top">
+          <div class="mini-brand">
+            <img src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg" alt="Logo Dhoqi Store">
+            <span>DHOQI STORE</span>
           </div>
-          <div class="laptop-base"></div>
+          <span class="online-indicator">TECH STORE</span>
         </div>
-        <div class="visual-caption">Smart Technology. Smart Choice.</div>
+
+        <div class="device-stage">
+          <div class="device-glow"></div>
+
+          <div class="laptop-device">
+            <div class="laptop-display">
+              <div class="display-content">
+                <img src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg" alt="Logo Dhoqi Store">
+                <span>TECHNOLOGY STORE</span>
+              </div>
+            </div>
+            <div class="laptop-keyboard"></div>
+          </div>
+        </div>
+
+        <div class="hero-card-bottom">
+          <div>
+            <strong>SMART TECHNOLOGY</strong>
+            <span>Smart Choice for Everyone</span>
+          </div>
+          <div class="hero-card-arrow">↗</div>
+        </div>
       </div>
-      <div class="floating-tag tag-one">PC & Laptop</div>
-      <div class="floating-tag tag-two">Digital Devices</div>
+
+      <div class="floating-chip chip-one">
+        <span class="chip-icon">▣</span>
+        <div>
+          <strong>Computer</strong>
+          <small>PC & Desktop</small>
+        </div>
+      </div>
+
+      <div class="floating-chip chip-two">
+        <span class="chip-icon">▱</span>
+        <div>
+          <strong>Laptop</strong>
+          <small>Work & Study</small>
+        </div>
+      </div>
     </div>
+
   </div>
+
+  <div class="hero-bottom-line"></div>
 </section>
 
-<section class="trust-strip">
-  <div class="container trust-inner">
-    <span>COMPUTER</span><i></i>
-    <span>LAPTOP</span><i></i>
-    <span>ACCESSORIES</span><i></i>
-    <span>NETWORKING</span><i></i>
+<!-- BRAND STRIP -->
+<section class="brand-strip">
+  <div class="container brand-strip-inner">
+    <span>COMPUTER</span>
+    <i></i>
+    <span>LAPTOP</span>
+    <i></i>
+    <span>ACCESSORIES</span>
+    <i></i>
+    <span>NETWORKING</span>
+    <i></i>
     <span>TECHNOLOGY</span>
   </div>
 </section>
 
-<section class="section" id="kategori">
+<!-- CATEGORY -->
+<section class="section category-section" id="kategori">
   <div class="container">
+
     <div class="section-heading reveal">
-      <span class="eyebrow">PRODUCT CATEGORIES</span>
-      <h2>Jelajahi <span>Kategori Produk</span></h2>
-      <p>Berbagai kebutuhan perangkat teknologi dalam satu tempat.</p>
+      <span class="section-label">EXPLORE CATEGORIES</span>
+      <h2>Temukan Kebutuhan <span>Teknologi Anda.</span></h2>
+      <p>Berbagai kategori produk teknologi untuk menunjang aktivitas digital.</p>
     </div>
 
     <div class="category-grid">
-      <a class="category-card reveal" href="#produk">
-        <div class="category-icon">▣</div>
+
+      <a href="#produk" class="category-card reveal">
+        <div class="category-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="3" y="3" width="18" height="13" rx="2"/>
+            <path d="M8 21h8M12 16v5"/>
+          </svg>
+        </div>
         <h3>Komputer & PC</h3>
-        <p>Perangkat komputer untuk kebutuhan personal dan bisnis.</p>
-        <span>Jelajahi →</span>
+        <p>Komputer desktop untuk kebutuhan personal, kantor, dan bisnis.</p>
+        <span class="category-link">Lihat kategori <b>↗</b></span>
       </a>
 
-      <a class="category-card reveal" href="#produk">
-        <div class="category-icon">▱</div>
+      <a href="#produk" class="category-card reveal">
+        <div class="category-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="4" y="2" width="16" height="17" rx="2"/>
+            <path d="M2 22h20M10 15h4"/>
+          </svg>
+        </div>
         <h3>Laptop</h3>
-        <p>Laptop untuk pendidikan, pekerjaan, dan produktivitas.</p>
-        <span>Jelajahi →</span>
+        <p>Laptop untuk produktivitas, pendidikan, pekerjaan, dan mobilitas.</p>
+        <span class="category-link">Lihat kategori <b>↗</b></span>
       </a>
 
-      <a class="category-card reveal" href="#produk">
-        <div class="category-icon">⌨</div>
-        <h3>Aksesori</h3>
-        <p>Keyboard, mouse, monitor, dan perangkat pendukung.</p>
-        <span>Jelajahi →</span>
+      <a href="#produk" class="category-card reveal">
+        <div class="category-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="3" y="8" width="18" height="11" rx="2"/>
+            <path d="M7 12h.01M11 12h.01M15 12h.01M7 16h10"/>
+          </svg>
+        </div>
+        <h3>Aksesori Komputer</h3>
+        <p>Keyboard, mouse, monitor, headset, dan perangkat pendukung.</p>
+        <span class="category-link">Lihat kategori <b>↗</b></span>
       </a>
 
-      <a class="category-card reveal" href="#produk">
-        <div class="category-icon">⌁</div>
-        <h3>Networking</h3>
-        <p>Router, switch, kabel, dan perangkat jaringan.</p>
-        <span>Jelajahi →</span>
-      </a>
-
-      <a class="category-card reveal" href="#produk">
-        <div class="category-icon">▤</div>
+      <a href="#produk" class="category-card reveal">
+        <div class="category-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="3" y="4" width="18" height="16" rx="2"/>
+            <path d="M7 8h10M7 12h10M7 16h5"/>
+          </svg>
+        </div>
         <h3>Printer</h3>
-        <p>Perangkat cetak dan kebutuhan perkantoran.</p>
-        <span>Jelajahi →</span>
+        <p>Printer dan perangkat cetak untuk kebutuhan rumah dan kantor.</p>
+        <span class="category-link">Lihat kategori <b>↗</b></span>
       </a>
 
-      <a class="category-card reveal" href="#produk">
-        <div class="category-icon">✦</div>
-        <h3>Teknologi Lainnya</h3>
-        <p>Beragam produk teknologi sesuai kebutuhan Anda.</p>
-        <span>Jelajahi →</span>
+      <a href="#produk" class="category-card reveal">
+        <div class="category-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7m10 10 2.1 2.1m0-14.2L17 7M7 17l-2.1 2.1"/>
+          </svg>
+        </div>
+        <h3>Networking</h3>
+        <p>Router, switch, kabel jaringan, dan perangkat konektivitas.</p>
+        <span class="category-link">Lihat kategori <b>↗</b></span>
       </a>
+
+      <a href="#produk" class="category-card reveal">
+        <div class="category-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="3" y="3" width="18" height="18" rx="3"/>
+            <path d="M8 8h8v8H8zM8 3v2m8-2v2M8 19v2m8-2v2"/>
+          </svg>
+        </div>
+        <h3>Teknologi Lainnya</h3>
+        <p>Berbagai perangkat dan perlengkapan teknologi lainnya.</p>
+        <span class="category-link">Lihat kategori <b>↗</b></span>
+      </a>
+
     </div>
   </div>
 </section>
 
-<section class="section products-section" id="produk">
+<!-- PRODUCT -->
+<section class="section product-section" id="produk">
   <div class="container">
+
     <div class="section-heading reveal">
-      <span class="eyebrow">OUR PRODUCTS</span>
-      <h2>Produk <span>Unggulan</span></h2>
-      <p>Contoh kategori produk yang akan tersedia di Dhoqi Store.</p>
+      <span class="section-label">OUR PRODUCTS</span>
+      <h2>Produk Pilihan <span>Dhoqi Store.</span></h2>
+      <p>Jelajahi contoh kategori produk yang dapat Anda pesan melalui Dhoqi Store.</p>
     </div>
 
     <div class="product-grid">
+
       <article class="product-card reveal">
-        <div class="product-image pc-image">
-          <span>PC</span>
+        <div class="product-visual visual-pc">
+          <span class="product-tag">COMPUTER</span>
+          <div class="product-art pc-art">
+            <div class="pc-monitor">
+              <div class="pc-screen">
+                <img src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg" alt="Dhoqi Store">
+              </div>
+            </div>
+            <div class="pc-stand"></div>
+            <div class="pc-base"></div>
+            <div class="pc-case"></div>
+          </div>
         </div>
         <div class="product-info">
-          <small>KOMPUTER</small>
+          <span class="product-category">KOMPUTER & PC</span>
           <h3>Desktop Computer</h3>
-          <p>Komputer untuk kebutuhan kantor, pendidikan, dan bisnis.</p>
-          <a href="https://wa.me/6289665922111?text=Halo%20Dhoqi%20Store%2C%20saya%20ingin%20bertanya%20tentang%20Desktop%20Computer." target="_blank">Tanyakan Produk ↗</a>
+          <p>Perangkat komputer untuk kebutuhan kerja, belajar, dan bisnis.</p>
+          <a href="https://wa.me/6289665922111?text=Halo%20Dhoqi%20Store%2C%20saya%20ingin%20bertanya%20tentang%20Desktop%20Computer." target="_blank" rel="noopener" class="product-link">Tanyakan Produk <b>↗</b></a>
         </div>
       </article>
 
       <article class="product-card reveal">
-        <div class="product-image laptop-image">
-          <span>LAPTOP</span>
+        <div class="product-visual visual-laptop">
+          <span class="product-tag">LAPTOP</span>
+          <div class="product-art laptop-art">
+            <div class="product-laptop-screen">
+              <div class="product-laptop-display">
+                <img src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg" alt="Dhoqi Store">
+              </div>
+            </div>
+            <div class="product-laptop-base"></div>
+          </div>
         </div>
         <div class="product-info">
-          <small>LAPTOP</small>
+          <span class="product-category">LAPTOP</span>
           <h3>Laptop</h3>
-          <p>Perangkat portabel untuk produktivitas dan mobilitas.</p>
-          <a href="https://wa.me/6289665922111?text=Halo%20Dhoqi%20Store%2C%20saya%20ingin%20bertanya%20tentang%20Laptop." target="_blank">Tanyakan Produk ↗</a>
+          <p>Perangkat portabel untuk mendukung aktivitas dan mobilitas.</p>
+          <a href="https://wa.me/6289665922111?text=Halo%20Dhoqi%20Store%2C%20saya%20ingin%20bertanya%20tentang%20Laptop." target="_blank" rel="noopener" class="product-link">Tanyakan Produk <b>↗</b></a>
         </div>
       </article>
 
       <article class="product-card reveal">
-        <div class="product-image accessories-image">
-          <span>ACCESSORIES</span>
+        <div class="product-visual visual-accessories">
+          <span class="product-tag">ACCESSORIES</span>
+          <div class="accessory-art">
+            <div class="keyboard-art"></div>
+            <div class="mouse-art"></div>
+          </div>
         </div>
         <div class="product-info">
-          <small>AKSESORI</small>
+          <span class="product-category">AKSESORI</span>
           <h3>Computer Accessories</h3>
-          <p>Perangkat pendukung untuk melengkapi kebutuhan komputer.</p>
-          <a href="https://wa.me/6289665922111?text=Halo%20Dhoqi%20Store%2C%20saya%20ingin%20bertanya%20tentang%20Aksesori%20Komputer." target="_blank">Tanyakan Produk ↗</a>
+          <p>Perlengkapan tambahan untuk menunjang pengalaman digital.</p>
+          <a href="https://wa.me/6289665922111?text=Halo%20Dhoqi%20Store%2C%20saya%20ingin%20bertanya%20tentang%20Aksesori%20Komputer." target="_blank" rel="noopener" class="product-link">Tanyakan Produk <b>↗</b></a>
         </div>
       </article>
+
     </div>
-    <p class="catalog-note">Katalog awal — harga, stok, dan foto produk akan ditambahkan setelah data produk tersedia.</p>
+
+    <p class="product-disclaimer">
+      Katalog contoh. Foto produk, harga, spesifikasi, dan ketersediaan akan diperbarui sesuai data barang yang tersedia.
+    </p>
   </div>
 </section>
 
-<section class="about-section section" id="tentang">
+<!-- ABOUT -->
+<section class="section about-section" id="tentang">
   <div class="container about-grid">
+
     <div class="about-visual reveal">
-      <div class="about-square">
-        <span class="about-d">D</span>
-        <span>DHOQI STORE</span>
+      <div class="about-ring ring-one"></div>
+      <div class="about-ring ring-two"></div>
+
+      <div class="about-logo-card">
+        <div class="about-logo-frame">
+          <img src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg" alt="Logo asli Dhoqi Store">
+        </div>
+        <strong>DHOQI STORE</strong>
+        <span>COMPUTER & TECHNOLOGY</span>
       </div>
-      <div class="about-stamp">TECHNOLOGY<br>STORE</div>
+
+      <div class="about-floating">SMART<br>TECHNOLOGY</div>
     </div>
 
-    <div class="about-text reveal">
-      <span class="eyebrow">ABOUT DHOQI STORE</span>
-      <h2>Solusi Teknologi<br><span>Dalam Satu Tempat.</span></h2>
+    <div class="about-content reveal">
+      <span class="section-label">ABOUT DHOQI STORE</span>
+      <h2>Partner Teknologi untuk <span>Kebutuhan Anda.</span></h2>
+
       <p>
         Dhoqi Store merupakan unit usaha yang berfokus pada penyediaan
         komputer, laptop, aksesori, perangkat jaringan, serta berbagai
-        produk teknologi untuk mendukung kebutuhan individu, pendidikan,
-        perkantoran, dan bisnis.
+        kebutuhan teknologi.
       </p>
+
       <p>
-        Kami hadir untuk memudahkan masyarakat mendapatkan perangkat
-        teknologi yang sesuai dengan kebutuhan.
+        Kami hadir untuk membantu individu, pelajar, institusi,
+        perkantoran, dan pelaku usaha dalam menemukan perangkat teknologi
+        yang sesuai dengan kebutuhan mereka.
       </p>
-      <a href="#kontak" class="btn btn-red">Hubungi Dhoqi Store</a>
+
+      <div class="about-points">
+        <div><span>✓</span> Produk komputer dan teknologi</div>
+        <div><span>✓</span> Pilihan perangkat sesuai kebutuhan</div>
+        <div><span>✓</span> Konsultasi sebelum pemesanan</div>
+      </div>
+
+      <a href="#kontak" class="btn btn-primary">Hubungi Dhoqi Store <span>↗</span></a>
     </div>
+
   </div>
 </section>
 
-<section class="section service-section">
+<!-- ADVANTAGES -->
+<section class="section advantage-section">
   <div class="container">
+
     <div class="section-heading reveal">
-      <span class="eyebrow">WHY DHOQI STORE</span>
-      <h2>Lebih dari Sekadar <span>Toko Komputer</span></h2>
-      <p>Kami ingin menjadi mitra kebutuhan teknologi Anda.</p>
+      <span class="section-label">WHY CHOOSE US</span>
+      <h2>Mengapa Dhoqi <span>Store?</span></h2>
+      <p>Kami ingin menjadi bagian dari perjalanan teknologi Anda.</p>
     </div>
 
-    <div class="service-grid">
-      <div class="service-item reveal">
-        <span>01</span>
-        <h3>Produk Teknologi</h3>
-        <p>Beragam kategori perangkat untuk berbagai kebutuhan.</p>
+    <div class="advantage-grid">
+      <div class="advantage-card reveal">
+        <span class="advantage-number">01</span>
+        <div class="advantage-icon">▣</div>
+        <h3>Beragam Produk</h3>
+        <p>Berbagai kategori perangkat komputer dan teknologi.</p>
       </div>
-      <div class="service-item reveal">
-        <span>02</span>
-        <h3>Konsultasi Produk</h3>
-        <p>Bantu menentukan perangkat sesuai kebutuhan dan anggaran.</p>
+
+      <div class="advantage-card reveal">
+        <span class="advantage-number">02</span>
+        <div class="advantage-icon">◎</div>
+        <h3>Konsultasi Kebutuhan</h3>
+        <p>Membantu memilih perangkat sesuai kebutuhan dan anggaran.</p>
       </div>
-      <div class="service-item reveal">
-        <span>03</span>
-        <h3>Dukungan Teknologi</h3>
+
+      <div class="advantage-card reveal">
+        <span class="advantage-number">03</span>
+        <div class="advantage-icon">↗</div>
+        <h3>Ekosistem Teknologi</h3>
         <p>Terhubung dengan ekosistem layanan teknologi Dhodo.</p>
       </div>
     </div>
+
   </div>
 </section>
 
+<!-- CONTACT -->
 <section class="contact-section" id="kontak">
+  <div class="contact-pattern"></div>
+
   <div class="container contact-inner reveal">
-    <div>
-      <span class="eyebrow">LET'S CONNECT</span>
-      <h2>Butuh Perangkat<br>Teknologi?</h2>
-      <p>Konsultasikan kebutuhan komputer dan teknologi Anda bersama Dhoqi Store.</p>
+    <div class="contact-copy">
+      <span class="contact-label">LET'S CONNECT</span>
+      <h2>Temukan Solusi<br>Teknologi Anda.</h2>
+      <p>
+        Punya kebutuhan komputer, laptop, atau perangkat teknologi?
+        Diskusikan kebutuhan Anda bersama Dhoqi Store.
+      </p>
     </div>
-    <a class="btn btn-white" href="https://wa.me/6289665922111?text=Halo%20Dhoqi%20Store%2C%20saya%20ingin%20bertanya%20tentang%20produk." target="_blank">
-      <span>WhatsApp Kami ↗</span>
+
+    <a class="contact-button" href="https://wa.me/6289665922111?text=Halo%20Dhoqi%20Store%2C%20saya%20ingin%20bertanya%20tentang%20produk." target="_blank" rel="noopener">
+      <span class="whatsapp-icon">WA</span>
+      <span>
+        <small>Hubungi kami melalui</small>
+        <strong>WhatsApp</strong>
+      </span>
+      <b>↗</b>
     </a>
   </div>
 </section>
+
 </main>
 
+<!-- FOOTER -->
 <footer class="footer">
-  <div class="container footer-inner">
-    <div>
-      <a href="#" class="brand footer-brand">
-        <span class="brand-icon">D</span>
-        <span>DHOQI<span class="red"> STORE</span></span>
+  <div class="container footer-main">
+
+    <div class="footer-brand-area">
+      <a href="#home" class="brand footer-brand">
+        <span class="brand-logo-wrap">
+          <img
+            class="brand-logo"
+            src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+            alt="Logo Dhoqi Store">
+        </span>
+        <span class="brand-name">DHOQI <b>STORE</b></span>
       </a>
-      <p>Technology & Computer Store</p>
+      <p>Computer & Technology Store.</p>
     </div>
-    <div class="footer-right">
-      <p>Bagian dari <a href="https://www.dhodo.co.id" target="_blank">PT. Dhodo Web Developer</a></p>
-      <p>© <span id="year"></span> Dhoqi Store. All Rights Reserved.</p>
+
+    <div class="footer-links">
+      <h4>NAVIGASI</h4>
+      <a href="#home">Beranda</a>
+      <a href="#kategori">Kategori</a>
+      <a href="#produk">Produk</a>
+      <a href="#tentang">Tentang Kami</a>
     </div>
+
+    <div class="footer-links">
+      <h4>HUBUNGI KAMI</h4>
+      <a href="https://wa.me/6289665922111" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="mailto:info@dhodo.id">Email</a>
+      <a href="https://www.dhodo.co.id" target="_blank" rel="noopener">Perusahaan Induk</a>
+    </div>
+
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> Dhoqi Store. All Rights Reserved.</p>
+    <p>Part of <a href="https://www.dhodo.co.id" target="_blank" rel="noopener">PT. Dhodo Web Developer</a></p>
   </div>
 </footer>
 
-<a class="floating-wa" href="https://wa.me/6289665922111" target="_blank" aria-label="WhatsApp Dhoqi Store">
-  <span>WA</span>
+<!-- FLOATING WHATSAPP -->
+<a class="floating-wa" href="https://wa.me/6289665922111" target="_blank" rel="noopener" aria-label="Hubungi Dhoqi Store melalui WhatsApp">
+  <span class="wa-radar"></span>
+  <span class="wa-radar radar-two"></span>
+  <span class="wa-symbol">WA</span>
 </a>
 
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
 <script>
+  // PAGE LOADER
+  window.addEventListener("load", () => {
+    setTimeout(() => {
+      document.getElementById("pageLoader").classList.add("loaded");
+    }, 450);
+  });
+
+  // MOBILE NAVIGATION
   const menuToggle = document.getElementById("menuToggle");
   const navMenu = document.getElementById("navMenu");
 
   menuToggle.addEventListener("click", () => {
-    navMenu.classList.toggle("active");
+    const isOpen = navMenu.classList.toggle("active");
+    menuToggle.classList.toggle("open", isOpen);
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
   });
 
-  document.querySelectorAll("#navMenu a").forEach(link => {
-    link.addEventListener("click", () => navMenu.classList.remove("active"));
+  document.querySelectorAll(".nav-link, .nav-contact").forEach(link => {
+    link.addEventListener("click", () => {
+      navMenu.classList.remove("active");
+      menuToggle.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
   });
 
-  document.getElementById("year").textContent = new Date().getFullYear();
+  // HEADER SCROLL EFFECT
+  const header = document.getElementById("header");
 
-  const observer = new IntersectionObserver(entries => {
+  window.addEventListener("scroll", () => {
+    header.classList.toggle("scrolled", window.scrollY > 30);
+  });
+
+  // SCROLL REVEAL
+  const revealObserver = new IntersectionObserver(entries => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         entry.target.classList.add("show");
-        observer.unobserve(entry.target);
+        revealObserver.unobserve(entry.target);
       }
     });
   }, { threshold: 0.12 });
 
-  document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+  document.querySelectorAll(".reveal").forEach(element => {
+    revealObserver.observe(element);
+  });
+
+  // ACTIVE NAVIGATION
+  const sections = document.querySelectorAll("main section[id]");
+  const navLinks = document.querySelectorAll(".nav-link");
+
+  window.addEventListener("scroll", () => {
+    let current = "";
+
+    sections.forEach(section => {
+      if (window.scrollY >= section.offsetTop - 150) {
+        current = section.getAttribute("id");
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.toggle(
+        "active",
+        link.getAttribute("href") === "#" + current
+      );
+    });
+  });
+
+  // BACK TO TOP
+  const backToTop = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    backToTop.classList.toggle("visible", window.scrollY > 450);
+  });
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  // YEAR
+  document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
 </body>
